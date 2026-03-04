@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Rock Paper Scissors</title>
+</head>
+
+<body>
+    <div class="game">
+        <h1>Rock Paper Scissors</h1>
+
+        <section class="score-section">
+            <h2>Score</h2>
+            <div class="score">
+                <span>Wins: <span id="wins">0</span></span>
+                <span>Losses: <span id="losses">0</span></span>
+                <span>Ties: <span id="ties">0</span></span>
+            </div>
+            <button class="reset-button" id="resetScore">Reset</button>
+        </section>
+
+        <section>
+            <h2>Player's Choice</h2>
+            <div class="player-choices">
+                <div class="choice" data-choice="rock">
+                    <img src="images/rock.png" alt="Rock">
+                </div>
+                <div class="choice" data-choice="paper">
+                    <img src="images/paper.png" alt="Paper">
+                </div>
+                <div class="choice" data-choice="scissors">
+                    <img src="images/scissors.png" alt="Scissors">
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Computer's Choice</h2>
+            <div class="computer-area">
+                <img src="images/question-mark.png" alt="Computer's Choice" id="computerChoice" class="computer-choice">
+                <div class="thinking" id="thinking"></div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Result</h2>
+            <div class="outcome" id="result">Make your choice!</div>
+        </section>
+
+    </div>
+</body>
+
+</html>
